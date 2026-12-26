@@ -1,0 +1,16 @@
+{
+"version":1,
+"generatedAt":"2026-12-26T10:10:55+09:00",
+"districts":["11680", "11650", "11710", "11170", "11200", "11440", "11350", "11500", "41135", "41590", "41117", "41465", "41285", "28185", "26350", "27260", "30200"],
+"parts":[
+{"kind":"trade","ym":"202612","file":"trade_202612.tsv.gz","sha":"387018d5232eaee4","rows":1897,"bytes":27223,"fetchedAt":"2026-12-26T10:10:55+09:00","missing":[],"stale":[]},
+{"kind":"trade","ym":"202611","file":"trade_202611.tsv.gz","sha":"0638ae6278a3755c","rows":4095,"bytes":57784,"fetchedAt":"2026-12-26T10:10:55+09:00","missing":[],"stale":[]},
+{"kind":"trade","ym":"202610","file":"trade_202610.tsv.gz","sha":"2a52dc9b27e137de","rows":4727,"bytes":64943,"fetchedAt":"2026-12-22T21:17:11+09:00","missing":[],"stale":[]},
+{"kind":"trade","ym":"202609","file":"trade_202609.tsv.gz","sha":"fa3cd93677d3738d","rows":3838,"bytes":52939,"fetchedAt":"2026-12-22T21:17:11+09:00","missing":[],"stale":[]},
+{"kind":"trade","ym":"202608","file":"trade_202608.tsv.gz","sha":"f2b265e1ba646191","rows":3687,"bytes":53493,"fetchedAt":"2026-12-22T21:17:11+09:00","missing":[],"stale":[]},
+{"kind":"trade","ym":"202607","file":"trade_202607.tsv.gz","sha":"404b3b81c1310e46","rows":5464,"bytes":73311,"fetchedAt":"2026-12-22T21:17:11+09:00","missing":[],"stale":[]},
+{"kind":"trade","ym":"202606","file":"trade_202606.tsv.gz","sha":"38b75d202888eaf0","rows":5415,"bytes":74461,"fetchedAt":"2026-12-22T21:17:11+09:00","missing":[],"stale":[]},
+{"kind":"rent","ym":"202611","file":"rent_202611.tsv.gz","sha":"1b5c12f3200e6fb4","rows":6911,"bytes":86136,"fetchedAt":"2026-12-26T10:10:55+09:00","missing":[],"stale":[]},
+{"kind":"rent","ym":"202610","file":"rent_202610.tsv.gz","sha":"a82314a1f8f0abd1","rows":8170,"bytes":98615,"fetchedAt":"2026-12-22T21:17:11+09:00","missing":[],"stale":[]}
+]
+}
